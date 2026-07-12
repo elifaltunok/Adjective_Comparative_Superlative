@@ -1,0 +1,25 @@
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Python Automated Caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Operating System Artefacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
